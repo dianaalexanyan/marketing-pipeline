@@ -1,8 +1,8 @@
-![Do the ads pay off? Claimed and real revenue for three campaigns](docs/banner-marketing-pipeline.png)
+![Ads dashboard: claimed and real revenue for each $1 spent, for three campaigns](docs/banner-marketing-pipeline.png)
 
 # Marketing pipeline: do the ads pay off?
 
-[![tests](https://github.com/dianaalexanyan/marketing-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/marketing-pipeline/actions/workflows/tests.yml) ![Python](docs/badges/python-1f45c4.svg) ![PostgreSQL](docs/badges/postgresql-1f45c4.svg) ![Docker](docs/badges/docker-1f45c4.svg) ![pytest](docs/badges/pytest-1f45c4.svg)
+[![tests](https://github.com/dianaalexanyan/marketing-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/dianaalexanyan/marketing-pipeline/actions/workflows/tests.yml) ![Python](docs/badges/python-59636e.svg) ![PostgreSQL](docs/badges/postgresql-59636e.svg) ![Docker](docs/badges/docker-59636e.svg) ![pytest](docs/badges/pytest-59636e.svg)
 
 Ads platforms report their own success, and several of them can claim the same sale. This pipeline puts ad spend next to what the shop really sold, and shows the profit each campaign leaves.
 
@@ -24,8 +24,8 @@ flowchart LR
     D --> E{Checks pass?}
     E -->|yes| F[Dashboard]
     E -->|no| G[Stop and keep the last good report]
-    classDef step fill:#cfe0f7,stroke:#1f45c4,color:#14213d,stroke-width:2px
-    classDef key fill:#1f45c4,stroke:#1f45c4,color:#ffffff
+    classDef step fill:#f5f6f7,stroke:#59636e,color:#1f2328,stroke-width:2px
+    classDef key fill:#1f2328,stroke:#8b949e,color:#ffffff
     class A,B,C,D,G step
     class E,F key
 ```
