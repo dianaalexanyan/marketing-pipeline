@@ -24,8 +24,8 @@ flowchart LR
     D --> E{Checks pass?}
     E -->|yes| F[Dashboard]
     E -->|no| G[Stop and keep the last good report]
-    classDef step fill:#f5f6f7,stroke:#59636e,color:#1f2328,stroke-width:2px
-    classDef key fill:#1f2328,stroke:#8b949e,color:#ffffff
+    classDef step fill:#161b22,stroke:#6e7681,color:#e6edf3,stroke-width:2px
+    classDef key fill:#e6edf3,stroke:#8b949e,color:#0d1117
     class A,B,C,D,G step
     class E,F key
 ```
